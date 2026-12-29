@@ -26,7 +26,7 @@ export default function EnglishLegalPage() {
 <h2 style={sectionTitle}>4. Hosting and technical infrastructure</h2>
 <p>The website may use hosting and content delivery network (CDN) providers which may set strictly necessary technical cookies for security and performance purposes.</p>
 <h2 style={sectionTitle}>5. Managing cookies</h2>
-<p>You may manage, restrict or disable cookies through your browser's settings. Disabling essential technical cookies may affect website functionality.</p>
+<p>You may manage, restrict or disable cookies through your browser&apos;s settings. Disabling essential technical cookies may affect website functionality.</p>
 <h2 style={sectionTitle}>6. Changes to this notice</h2>
 <p>This notice may be amended to reflect changes in law or website services. Please refer to this page for the latest information.</p>
         <p style={{marginTop:'54px',opacity:0.6}}>Last updated: May 2026</p>
