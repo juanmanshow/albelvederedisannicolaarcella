@@ -26,7 +26,7 @@ export default function EnglishLegalPage() {
 <h2 style={sectionTitle}>3. Purposes of processing</h2>
 <p>Personal data is processed to respond to enquiries, manage bookings and stays, meet fiscal and legal obligations, comply with Italian public-safety requirements for hospitality and communicate with guests.</p>
 <h2 style={sectionTitle}>4. Legal basis</h2>
-<p>Processing is based on pre-contractual or contractual measures requested by the visitor, compliance with legal obligations and the controller's legitimate interest in managing communications.</p>
+<p>Processing is based on pre-contractual or contractual measures requested by the visitor, compliance with legal obligations and the controller&apos;s legitimate interest in managing communications.</p>
 <h2 style={sectionTitle}>5. Processing methods and security</h2>
 <p>Data is processed using electronic and digital tools with appropriate security measures aimed at preventing unauthorised access, disclosure, alteration or destruction.</p>
 <h2 style={sectionTitle}>6. Data retention</h2>
