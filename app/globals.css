@@ -327,8 +327,8 @@ h3 {
 .contact {
   text-align: center;
   background: var(--sand);
-  padding-top: 105px;
-  padding-bottom: 110px;
+  padding-top: 50px;
+  padding-bottom: 50px;
 }
 
 .contact .heroActions {
