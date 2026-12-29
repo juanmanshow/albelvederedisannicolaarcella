@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import './globals.css';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import {
