@@ -21,7 +21,7 @@ const apartments = [
   {
     name: 'Appartamento Superior con balcone',
     text: 'Luminoso, mediterraneo, ideale per vivere San Nicola Arcella tra mare, relax e comfort.',
-    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato', 'Posto auto privato incluso','Aria Condizionata','Balcone'],
+    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato', 'Posto auto privato','Aria Condizionata','Balcone'],
   },
   {
     name: 'Appartamento Superior',
