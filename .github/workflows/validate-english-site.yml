@@ -1,0 +1,16 @@
+name: Validate multilingual Next.js site
+on:
+  push:
+    branches:
+      - english-i18n-and-parking-2026-12-29-review
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
