@@ -85,6 +85,8 @@ export default function Home() {
   };
   const [scrolled, setScrolled] = useState(false);
   const [placeImageIndex, setPlaceImageIndex] = useState(0);
+  const [placeGalleryVisible, setPlaceGalleryVisible] = useState(false);
+  const [loadedPlaceImages, setLoadedPlaceImages] = useState<number[]>([]);
   const [menuOpen, setMenuOpen] = useState(false);
   const [mobileApartmentsOpen, setMobileApartmentsOpen] = useState(false);
   const scrollToTop = () => {
@@ -100,13 +102,52 @@ export default function Home() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
   
+  // Only begin downloading panorama images when the section is near the viewport.
   useEffect(() => {
-    const interval = setInterval(() => {
+    const el = document.getElementById('place');
+    if (!el || !('IntersectionObserver' in window)) {
+      setPlaceGalleryVisible(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setPlaceGalleryVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '600px 0px' }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!placeGalleryVisible) return;
+
+    setLoadedPlaceImages((current) =>
+      current.includes(placeImageIndex) ? current : [...current, placeImageIndex]
+    );
+
+    // Prefetch the following slide while the current one is displayed.
+    const prefetch = window.setTimeout(() => {
+      const next = (placeImageIndex + 1) % placeImages.length;
+      setLoadedPlaceImages((current) =>
+        current.includes(next) ? current : [...current, next]
+      );
+    }, 1800);
+
+    const interval = window.setTimeout(() => {
       setPlaceImageIndex((current) => (current + 1) % placeImages.length);
     }, 7000);
-  
-    return () => clearInterval(interval);
-  }, []);
+
+    return () => {
+      window.clearTimeout(prefetch);
+      window.clearTimeout(interval);
+    };
+  }, [placeImageIndex, placeGalleryVisible]);
   
   useEffect(() => {
     document.body.style.overflow = menuOpen ? 'hidden' : '';
@@ -296,7 +337,9 @@ export default function Home() {
             key={image}
             className={`placeImageSlide ${index === placeImageIndex ? 'active' : ''}`}
             style={{
-              backgroundImage: `linear-gradient(rgba(111, 158, 181, 0.2), rgba(111, 158, 181, 0.2)), url('${image}')`,
+              backgroundImage: loadedPlaceImages.includes(index)
+                ? `linear-gradient(rgba(111, 158, 181, 0.2), rgba(111, 158, 181, 0.2)), url('${image}')`
+                : 'none',
             }}
           />
         ))}
