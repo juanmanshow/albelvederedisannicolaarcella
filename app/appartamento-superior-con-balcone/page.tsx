@@ -223,6 +223,8 @@ export default function AppartamentoSuperiorConBalcone() {
             >
               <img
                 src={image}
+                loading="lazy"
+                decoding="async"
                 alt="Dettaglio Appartamento Superior con balcone"
               />
             </button>

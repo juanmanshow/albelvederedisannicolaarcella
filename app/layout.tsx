@@ -10,12 +10,12 @@ export const viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: 'Al Belvedere di San Nicola Arcella',
+    default: 'Appartamenti e Case Vacanza a San Nicola Arcella | Al Belvedere',
     template: '%s | Al Belvedere',
   },
 
   alternates: {
-    canonical: 'https://albelvederedisannicolaarcella.com',
+    canonical: '/',
   },
   
   themeColor: '#173746',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    'Boutique apartments in San Nicola Arcella, Calabria. Appartamenti mediterranei vicino all’Arcomagno e alla Riviera dei Cedri.',
+    'Due appartamenti per vacanze nel centro di San Nicola Arcella, con cucina attrezzata e aria condizionata. Scopri gli alloggi e contattaci per disponibilità.',
 
   keywords: [
     'San Nicola Arcella',
@@ -45,10 +45,10 @@ export const metadata: Metadata = {
   ),
 
   openGraph: {
-    title: 'Al Belvedere di San Nicola Arcella',
+    title: 'Appartamenti e Case Vacanza a San Nicola Arcella | Al Belvedere',
 
     description:
-      'Boutique apartments in San Nicola Arcella, Calabria, near Arcomagno and Riviera dei Cedri.',
+      'Appartamenti per vacanze a San Nicola Arcella, vicino al centro storico, all’Arcomagno e alla Riviera dei Cedri.',
 
     url: 'https://albelvederedisannicolaarcella.com',
 
@@ -75,10 +75,10 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
 
-    title: 'Al Belvedere di San Nicola Arcella',
+    title: 'Appartamenti e Case Vacanza a San Nicola Arcella | Al Belvedere',
 
     description:
-      'Boutique apartments in Calabria between sea, Arcomagno and Riviera dei Cedri.',
+      'Appartamenti a San Nicola Arcella, in Calabria: scopri i nostri alloggi e contattaci direttamente.',
 
     images: ['/images/hero.jpg'],
   },
