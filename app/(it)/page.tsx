@@ -370,7 +370,7 @@ export default function Home() {
           </span>
           <span>
             <Car size={20} />
-            Parcheggio secondo appartamento
+            Parcheggio: privato o strisce blu
           </span>
           <span>
             <Snowflake size={20} />
