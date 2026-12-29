@@ -66,7 +66,7 @@ export default function SanNicolaArcellaEnglishPage() {
         <div className="placePageHeroContent">
           <p className="sectionLabel">Riviera dei Cedri</p>
           <h1>San Nicola Arcella</h1>
-          <p>Discover one of Calabria's most enchanting seaside villages, where dramatic cliffs, clear waters and spectacular sunsets meet the Gulf of Policastro.</p>
+          <p>Discover one of Calabria&apos;s most enchanting seaside villages, where dramatic cliffs, clear waters and spectacular sunsets meet the Gulf of Policastro.</p>
           <div className="heroActions">
             <Link href="/en#apartments" className="btn primary">Explore our apartments</Link>
             <Link href="/en#contact" className="btn secondary">Enquire about availability</Link>
@@ -98,7 +98,7 @@ export default function SanNicolaArcellaEnglishPage() {
       <section className="placeEditorialSection">
         <div className="placeTextBlock">
           <p className="sectionLabel">Things to see</p>
-          <h2>San Nicola Arcella's old town</h2>
+          <h2>San Nicola Arcella&apos;s old town</h2>
           <p>Winding alleys, small squares and glimpses of the sea give the historic centre its distinctly Mediterranean atmosphere.</p>
           <p>Take a leisurely walk to discover local restaurants, cafés, terraces and viewpoints across the Gulf of Policastro.</p>
         </div>
@@ -109,7 +109,7 @@ export default function SanNicolaArcellaEnglishPage() {
         <div className="placeTextBlock">
           <p className="sectionLabel">Nature</p>
           <h2>The Arcomagno</h2>
-          <p>One of Calabria's most memorable coastal landmarks, the Arcomagno is a small natural bay beneath a monumental stone arch.</p>
+          <p>One of Calabria&apos;s most memorable coastal landmarks, the Arcomagno is a small natural bay beneath a monumental stone arch.</p>
           <p>Its turquoise water, sheltered beach and the evening light make it an unforgettable sight on the Riviera dei Cedri. Always check local access conditions before visiting.</p>
         </div>
       </section>
@@ -119,7 +119,7 @@ export default function SanNicolaArcellaEnglishPage() {
         <div className="infoGrid">
           <div>
             <MapPin size={22}/><h3>Location</h3>
-            <p>San Nicola Arcella is on Calabria's Tyrrhenian coast, between Praia a Mare and Scalea.</p>
+            <p>San Nicola Arcella is on Calabria&apos;s Tyrrhenian coast, between Praia a Mare and Scalea.</p>
           </div>
           <div>
             <Camera size={22}/><h3>When to visit</h3>
@@ -150,7 +150,7 @@ export default function SanNicolaArcellaEnglishPage() {
       <section className="placeCta">
         <p className="sectionLabel">Stay in San Nicola Arcella</p>
         <h2>Experience the Riviera dei Cedri</h2>
-        <p>Explore Al Belvedere's two holiday apartments and enjoy a getaway of beaches, picturesque streets and panoramic views.</p>
+        <p>Explore Al Belvedere&apos;s two holiday apartments and enjoy a getaway of beaches, picturesque streets and panoramic views.</p>
         <div className="heroActions">
           <Link href="/en#apartments" className="btn primary">Explore our apartments</Link>
           <Link href="/en#contact" className="btn secondary">Enquire about availability</Link>
