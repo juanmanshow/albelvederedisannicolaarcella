@@ -297,6 +297,8 @@ export default function AppartamentoSuperiorConBalcone() {
         <div className="footerTop">
           <div className="footerBrand">
             <img
+              loading="lazy"
+              decoding="async"
               src="/images/icon.png"
               alt="Logo Al Belvedere di San Nicola Arcella"
               className="footerLogo"

@@ -362,18 +362,18 @@ export default function Home() {
         </div>
 
         <div className="amenityStrip">
-          <img src="/images/kitchen1.jpg"     alt="Mediterranean kitchen apartment in San Nicola Arcella"/>
-          <img src="/images/bathroom1.jpg" alt="Private bathroom apartment Calabria" />
-          <img src="/images/detail1.jpg" alt="Interior design detail Al Belvedere apartment" />
-          <img src="/images/balcony1.jpg" alt="Balcony apartment in San Nicola Arcella" />
-          <img src="/images/bedroom1.jpg" alt="Bedroom apartment near Arcomagno" />
-          <img src="/images/sofa1.jpg" alt="Living room apartment Calabria" />
-          <img src="/images/kitchen2.jpg" alt="Equipped kitchen holiday apartment Calabria" />
-          <img src="/images/bathroom2.jpg" alt="Modern bathroom Al Belvedere" />
-          <img src="/images/detail2.jpg" alt="Mediterranean apartment details" />
-          <img src="/images/external_view.jpg" alt="Exterior view San Nicola Arcella apartment" />
-          <img src="/images/bedroom2.jpg" alt="Bright bedroom Riviera dei Cedri apartment" />
-          <img src="/images/sofa2.jpg" alt="Relax area apartment Calabria"
+          <img loading="lazy" decoding="async" src="/images/kitchen1.jpg"     alt="Mediterranean kitchen apartment in San Nicola Arcella"/>
+          <img loading="lazy" decoding="async" src="/images/bathroom1.jpg" alt="Private bathroom apartment Calabria" />
+          <img loading="lazy" decoding="async" src="/images/detail1.jpg" alt="Interior design detail Al Belvedere apartment" />
+          <img loading="lazy" decoding="async" src="/images/balcony1.jpg" alt="Balcony apartment in San Nicola Arcella" />
+          <img loading="lazy" decoding="async" src="/images/bedroom1.jpg" alt="Bedroom apartment near Arcomagno" />
+          <img loading="lazy" decoding="async" src="/images/sofa1.jpg" alt="Living room apartment Calabria" />
+          <img loading="lazy" decoding="async" src="/images/kitchen2.jpg" alt="Equipped kitchen holiday apartment Calabria" />
+          <img loading="lazy" decoding="async" src="/images/bathroom2.jpg" alt="Modern bathroom Al Belvedere" />
+          <img loading="lazy" decoding="async" src="/images/detail2.jpg" alt="Mediterranean apartment details" />
+          <img loading="lazy" decoding="async" src="/images/external_view.jpg" alt="Exterior view San Nicola Arcella apartment" />
+          <img loading="lazy" decoding="async" src="/images/bedroom2.jpg" alt="Bright bedroom Riviera dei Cedri apartment" />
+          <img loading="lazy" decoding="async" src="/images/sofa2.jpg" alt="Relax area apartment Calabria"
  />
         </div>
         <div className="galleryCta">
@@ -573,6 +573,8 @@ export default function Home() {
           <div className="footerBrand">
 
             <img
+              loading="lazy"
+              decoding="async"
               src="/images/icon.png"
               alt="Logo Al Belvedere di San Nicola Arcella"
               className="footerLogo"
