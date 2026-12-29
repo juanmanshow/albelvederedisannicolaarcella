@@ -1,8 +1,8 @@
-name: Validate multilingual Next.js site
+name: Validate Next.js static export
 on:
-  push:
+  pull_request:
     branches:
-      - english-i18n-and-parking-2026-12-29-review
+      - main
 jobs:
   build:
     runs-on: ubuntu-latest
