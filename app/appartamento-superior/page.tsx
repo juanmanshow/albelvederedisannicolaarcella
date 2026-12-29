@@ -223,6 +223,8 @@ export default function AppartamentoSuperior() {
             >
               <img
                 src={image}
+                loading="lazy"
+                decoding="async"
                 alt="Dettaglio Appartamento Superior"
               />
             </button>
