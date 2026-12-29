@@ -430,7 +430,41 @@ export default function Home() {
           Prenota direttamente per ricevere assistenza e condizioni economiche dedicate.
         </p>
       </section>
+      <section id="contact" className="contact">
+        <p className="sectionLabel">Book your stay</p>
+        <h2>Richiedi disponibilità</h2>
+        <p>Scrivici per date, numero di ospiti e appartamento preferito.</p>
+        <div className="heroActions">
+          <a
+            className="btn phoneBtn"
+            href="tel:+393485721282"
+          >
+            +39 348 572 1282
+          </a>
 
+          <a
+            className="btn primary whatsappBtn"
+            href="https://wa.me/393485721282"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="/images/whatsapp.png"
+              alt="WhatsApp"
+              className="btnSvgIcon"
+            />
+
+            WhatsApp
+          </a>
+
+          <a
+            className="btn phoneBtn"
+            href="mailto:giovanniesposito99.ge@gmail.com"
+          >
+            E-mail
+          </a>
+        </div>
+      </section>
       <section id="faq" className="faq">
         <p className="sectionLabel">FAQ</p>
         <h2>Informazioni utili</h2>
@@ -500,41 +534,7 @@ export default function Home() {
         </details>
       </section>
 
-      <section id="contact" className="contact">
-        <p className="sectionLabel">Book your stay</p>
-        <h2>Richiedi disponibilità</h2>
-        <p>Scrivici per date, numero di ospiti e appartamento preferito.</p>
-        <div className="heroActions">
-          <a
-            className="btn phoneBtn"
-            href="tel:+393485721282"
-          >
-            +39 348 572 1282
-          </a>
-
-          <a
-            className="btn primary whatsappBtn"
-            href="https://wa.me/393485721282"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="/images/whatsapp.png"
-              alt="WhatsApp"
-              className="btnSvgIcon"
-            />
-
-            WhatsApp
-          </a>
-
-          <a
-            className="btn phoneBtn"
-            href="mailto:giovanniesposito99.ge@gmail.com"
-          >
-            E-mail
-          </a>
-        </div>
-      </section>
+      
       <section id="reviews" className="reviews">
         <p className="sectionLabel">Guest reviews</p>
 
