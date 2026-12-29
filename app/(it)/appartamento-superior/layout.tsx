@@ -8,7 +8,7 @@ const canonicalPath = "/appartamento-superior";
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: canonicalPath },
+  alternates: { canonical: canonicalPath, languages: { it: canonicalPath, en: '/en' + canonicalPath } },
   openGraph: {
     title: `${title} | Al Belvedere`,
     description,

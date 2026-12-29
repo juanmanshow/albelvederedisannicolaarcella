@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 import Lightbox from 'yet-another-react-lightbox';
 import 'yet-another-react-lightbox/styles.css';
 import {
@@ -17,32 +18,32 @@ import {
 } from 'lucide-react';
 
 const gallery = [
-  '/images/apartment-1.jpg',
-  '/images/balcony1.jpg',
-  '/images/bedroom1.jpg',
-  '/images/kitchen1.jpg',
-  '/images/bathroom1.jpg',
-  '/images/sofa1.jpg',
-  '/images/intro1.jpg',
-  '/images/fullview1.jpg',
-  '/images/bedroomall1.jpg',
-  '/images/bedroomall1_1.jpg',
-  '/images/bedroomdetail1.jpg',
-  '/images/wardrobe1.jpg',
-  '/images/bathroom1_1.jpg',
-  '/images/soggiorno1.jpg',
-  '/images/sofabed1.jpg',
-  '/images/mosquitonet1.jpg',
-  '/images/arco1.jpg',
-  '/images/hanger1.jpg',
-  '/images/pianerottolo1.jpg',
+  '/images/apartment-2.jpg',
+  '/images/bedroom2.jpg',
+  '/images/kitchen2.jpg',
+  '/images/bathroom2.jpg',
+  '/images/sofa2.jpg',
+  '/images/detail2.jpg',
+  '/images/mainview2.jpg',
+  '/images/bedroom2_2.jpg',
+  '/images/bedroomfromoutside2.jpg',
+  '/images/opensofa2_2.jpg',
+  '/images/soggiorno2.jpg',
+  '/images/soggiorno2_2.jpg',
+  '/images/cucina2.jpg',
+  '/images/cucina2_2.jpg',
+  '/images/bathroom2_2.jpg',
+  '/images/corridoio2.jpg',
+  '/images/corridoio2_2.jpg',
   '/images/pianerottoloshared.jpg',
+  '/images/hanger2.jpg',
+  '/images/viewfrom2.jpg',
   '/images/external_view.jpg',
   '/images/belvedere.jpg',
   '/images/arcomagno.jpg',
 ];
 
-export default function AppartamentoSuperiorConBalcone() {
+export default function AppartamentoSuperior() {
   const [open, setOpen] = useState(false);
   const [photoIndex, setPhotoIndex] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -108,6 +109,7 @@ export default function AppartamentoSuperiorConBalcone() {
         <Link href="/#contact">Recensioni</Link>
         <Link href="/#contact">Contatti</Link>
         <Link href="/#faq">FAQ</Link>
+        <LanguageSwitcher page="/appartamento-superior" language="it" />
       </nav>
 
         <button
@@ -169,16 +171,17 @@ export default function AppartamentoSuperiorConBalcone() {
         <Link href="/#faq" onClick={() => setMenuOpen(false)}>
           FAQ
         </Link>
+        <LanguageSwitcher page="/appartamento-superior" language="it" />
       </div>
 
       <section className="apartmentPageHero">
         <p className="sectionLabel">Boutique apartment</p>
 
-        <h1>Appartamento Superior con balcone</h1>
+        <h1>Appartamento Superior</h1>
 
         <p>
-          Un appartamento luminoso e mediterraneo, con balcone privato, pensato
-          per vivere San Nicola Arcella tra comfort, quiete e posizione centrale.
+          Un appartamento accogliente e appena rinnovato, pensato per vivere San Nicola
+          Arcella con semplicità, comfort e una posizione centrale.
         </p>
 
         <div className="heroActions">
@@ -207,7 +210,7 @@ export default function AppartamentoSuperiorConBalcone() {
         >
           <img
             src={gallery[0]}
-            alt="Appartamento Superior con balcone a San Nicola Arcella"
+            alt="Appartamento Superior a San Nicola Arcella"
           />
         </button>
 
@@ -225,7 +228,7 @@ export default function AppartamentoSuperiorConBalcone() {
                 src={image}
                 loading="lazy"
                 decoding="async"
-                alt="Dettaglio Appartamento Superior con balcone"
+                alt="Dettaglio Appartamento Superior"
               />
             </button>
           ))}
@@ -247,10 +250,13 @@ export default function AppartamentoSuperiorConBalcone() {
 
         <div className="apartmentPageText">
           <p>
-            Ideale per coppie, famiglie o piccoli gruppi, l’appartamento offre
-            camera da letto, divano letto, cucina attrezzata, bagno privato,
-            aria condizionata, posto auto e balcone.
+            Ideale per coppie, famiglie o piccoli gruppi, l’appartamento offre camera da
+            letto, divano letto, cucina attrezzata, bagno privato e aria condizionata.
+            Non è incluso un posto auto privato: nelle vicinanze si trovano strisce blu a pagamento, soggette a disponibilità.
           </p>
+
+          <p>Entrambi gli appartamenti sono raggiungibili attraverso la ZTL.
+            Comunicaci la targa dell’auto prima dell’arrivo: la registrazione per l’accesso sarà gestita da noi.</p>
 
           <ul>
             <li>
@@ -259,7 +265,7 @@ export default function AppartamentoSuperiorConBalcone() {
             </li>
             <li>
               <Car size={20} />
-              Posto auto
+              Strisce blu a pagamento
             </li>
             <li>
               <Snowflake size={20} />
