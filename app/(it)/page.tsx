@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import './globals.css';
 import Link from 'next/link';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 import {
   MapPin,
   Car,
@@ -21,12 +21,12 @@ const apartments = [
   {
     name: 'Appartamento Superior con balcone',
     text: 'Luminoso, mediterraneo, ideale per vivere San Nicola Arcella tra mare, relax e comfort.',
-    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato', 'Posto auto','Aria Condizionata','Balcone'],
+    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato', 'Posto auto privato incluso','Aria Condizionata','Balcone'],
   },
   {
     name: 'Appartamento Superior',
     text: 'Adiacente e appena rinnovato, perfetto per famiglie, coppie o soggiorni con amici.',
-    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato', 'Posto auto','Aria Condizionata'],
+    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato', 'Strisce blu a pagamento','Aria Condizionata'],
   },
 ];
 const placeImages = [
@@ -197,6 +197,7 @@ export default function Home() {
         <Link href="/#reviews">Recensioni</Link>
         <Link href="/#contact">Contatti</Link>
         <Link href="/#faq">FAQ</Link>
+        <LanguageSwitcher page="" language="it" />
       </nav>
         <button
           className="menuToggle"
@@ -235,7 +236,8 @@ export default function Home() {
           <a href="#place" onClick={() => setMenuOpen(false)}>San Nicola Arcella</a>
           <a href="#contact" onClick={() => setMenuOpen(false)}>Contatti</a>
           <a href="#faq" onClick={() => setMenuOpen(false)}>FAQ</a>
-        </div>
+        <LanguageSwitcher page="" language="it" />
+      </div>
 
       <section className="hero">
         <div className="heroOverlay" />
@@ -368,7 +370,7 @@ export default function Home() {
           </span>
           <span>
             <Car size={20} />
-            Posto auto
+            Parcheggio: privato o strisce blu
           </span>
           <span>
             <Snowflake size={20} />
@@ -440,8 +442,11 @@ export default function Home() {
         </details>
         <details>
           <summary>È disponibile il posto auto?</summary>
-          <p>Sì, gli appartamenti dispongono di posto auto. Uno dentro il cortile del residence ed uno nel parcheggio pubblico riservato ai residenti. In ogni caso, il parcheggio è incluso nel prezzo.
-          <br />  <br /> Dal 1 Giugno al 31 Agosto, sarà necessario comunicare la Targa del proprio veicolo per accedere alla ZTL.
+          <p>Il Superior con balcone dispone del posto auto privato n. 39 all’interno del residence, incluso nel soggiorno.
+            Il Superior senza balcone non dispone di posto auto privato: nelle vicinanze sono presenti parcheggi pubblici
+            a strisce blu a pagamento, soggetti a disponibilità.
+            <br /><br />Per entrambi gli appartamenti è possibile accedere alla ZTL.
+            Comunicaci la targa del veicolo prima dell’arrivo: penseremo noi a registrarla per l’accesso.
           </p>
         </details>
         <details>
@@ -472,7 +477,7 @@ export default function Home() {
         </details>
         <details>
           <summary>Come posso prenotare?</summary>
-          <p>Puoi richiedere disponibilità via WhatsApp o email. In seguito integreremo il calendario con Booking e Airbnb.</p>
+          <p>Puoi richiedere disponibilità e un preventivo diretto tramite WhatsApp, telefono o e-mail. Indicaci le date, il numero di ospiti e l’appartamento preferito.</p>
         </details>
         <details>
           <summary>Gli animali sono ammessi?</summary>

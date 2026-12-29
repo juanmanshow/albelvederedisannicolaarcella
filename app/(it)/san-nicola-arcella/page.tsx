@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 import {
   MapPin,
   Waves,
@@ -78,7 +79,8 @@ export default function SanNicolaArcellaPage() {
           <Link href="/#reviews">Recensioni</Link>
           <Link href="/#contact">Contatti</Link>
           <Link href="/#faq">FAQ</Link>
-        </nav>
+          <LanguageSwitcher page="/san-nicola-arcella" language="it" />
+      </nav>
 
         <button
           className="menuToggle"
@@ -139,6 +141,7 @@ export default function SanNicolaArcellaPage() {
         <Link href="/#faq" onClick={() => setMenuOpen(false)}>
           FAQ
         </Link>
+        <LanguageSwitcher page="/san-nicola-arcella" language="it" />
       </div>
 
       <section className="placePageHero">

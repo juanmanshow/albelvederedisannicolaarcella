@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 
 export default function PrivacyPolicyPage() {
   return (
@@ -21,6 +22,7 @@ export default function PrivacyPolicyPage() {
 
 </Link>
 
+<LanguageSwitcher page="/privacy-policy" language="it" />
 </header>
     <main
       style={{

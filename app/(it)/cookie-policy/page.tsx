@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
 
 export default function CookiePolicyPage() {
     return (
@@ -20,7 +21,8 @@ export default function CookiePolicyPage() {
 
             </Link>
 
-            </header>
+            <LanguageSwitcher page="/cookie-policy" language="it" />
+</header>
       <main
         style={{
           maxWidth: '900px',
