@@ -138,7 +138,7 @@ export default function EnglishHome() {
           <div className="heroContent">
             <p className="eyebrow">San Nicola Arcella · Riviera dei Cedri</p>
             <h1>Al Belvedere di San Nicola Arcella</h1>
-            <p className="subtitle">Bright, welcoming Mediterranean holiday apartments for enjoying Calabria's beautiful coast, peaceful atmosphere and unforgettable views.</p>
+            <p className="subtitle">Bright, welcoming Mediterranean holiday apartments for enjoying Calabria&apos;s beautiful coast, peaceful atmosphere and unforgettable views.</p>
             <div className="heroActions">
               <a href="#apartments" className="btn primary">Explore the apartments</a>
               <a href="#contact" className="btn secondary">Enquire about availability</a>
@@ -150,7 +150,7 @@ export default function EnglishHome() {
         <section className="intro">
           <p className="sectionLabel">Boutique apartments</p>
           <h2>Your holiday home by the sea, made for slowing down.</h2>
-          <p>At Al Belvedere, natural light and Mediterranean details meet a central location just a short walk from San Nicola Arcella's charming old town.</p>
+          <p>At Al Belvedere, natural light and Mediterranean details meet a central location just a short walk from San Nicola Arcella&apos;s charming old town.</p>
         </section>
 
         <section id="apartments" className="apartments">
@@ -176,7 +176,7 @@ export default function EnglishHome() {
 
         <section className="experience">
           <div><p className="sectionLabel">The experience</p><h2>Beaches, coastal villages, sunsets and slower days.</h2></div>
-          <p>From Arcomagno and Dino Island to the beaches of the Riviera dei Cedri and the old town's narrow lanes, every day brings a new experience.</p>
+          <p>From Arcomagno and Dino Island to the beaches of the Riviera dei Cedri and the old town&apos;s narrow lanes, every day brings a new experience.</p>
         </section>
 
         <section id="place" className="place">
@@ -190,7 +190,7 @@ export default function EnglishHome() {
           <div className="placeText">
             <p className="sectionLabel">Discover</p>
             <h2>San Nicola Arcella</h2>
-            <p>One of Calabria's most picturesque coastal villages, with dramatic cliffs, sweeping Tyrrhenian Sea views and easy access to Arcomagno, Praia a Mare and Scalea.</p>
+            <p>One of Calabria&apos;s most picturesque coastal villages, with dramatic cliffs, sweeping Tyrrhenian Sea views and easy access to Arcomagno, Praia a Mare and Scalea.</p>
             <Link href="/en/san-nicola-arcella" className="placeButton">Discover the local area</Link>
           </div>
         </section>
