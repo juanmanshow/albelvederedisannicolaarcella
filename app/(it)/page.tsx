@@ -193,7 +193,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
-        <Link href="/#place">San Nicola Arcella</Link>
+        <Link href="/san-nicola-arcella">San Nicola Arcella</Link>
         <Link href="/#reviews">Recensioni</Link>
         <Link href="/#contact">Contatti</Link>
         <Link href="/#faq">FAQ</Link>
@@ -233,7 +233,7 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <a href="#place" onClick={() => setMenuOpen(false)}>San Nicola Arcella</a>
+          <Link href="/san-nicola-arcella" onClick={() => setMenuOpen(false)}>San Nicola Arcella</Link>
           <a href="#contact" onClick={() => setMenuOpen(false)}>Contatti</a>
           <a href="#faq" onClick={() => setMenuOpen(false)}>FAQ</a>
         <LanguageSwitcher page="" language="it" />
