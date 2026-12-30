@@ -99,7 +99,7 @@ export default function EnglishApartmentPage() {
       <section className="apartmentPageHero">
         <p className="sectionLabel">Holiday apartment</p>
         <h1>Superior Apartment with Balcony</h1>
-        <p>A bright Mediterranean-style apartment in central San Nicola Arcella, with a private balcony and an included parking space inside the residence.</p>
+        <p>An apartment with a private balcony and included parking space No. 39 inside the residence, close to the old town.</p>
         <div className="heroActions">
           <a href={'https://wa.me/393485721282?text=' + encodeURIComponent('Hello! I would like to enquire about availability for the Superior Apartment with Balcony.')}
             className="btn primary whatsappBtn" target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -125,7 +125,7 @@ export default function EnglishApartmentPage() {
       <section className="apartmentPageContent">
         <div>
           <p className="sectionLabel">Apartment details</p>
-          <h2>Comfort, convenience and a Mediterranean feel.</h2>
+          <h2>Apartment spaces and amenities.</h2>
         </div>
         <div className="apartmentPageText">
           <p>Ideal for couples and families, the apartment has a separate bedroom, a sofa bed,

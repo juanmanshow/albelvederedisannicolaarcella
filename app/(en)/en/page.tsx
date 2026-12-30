@@ -8,18 +8,19 @@ import {
 } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import EnglishFooter from '@/components/EnglishFooter';
+import AmenitiesGallery from '@/components/AmenitiesGallery';
 
 const apartments = [
   {
     name: 'Superior Apartment with Balcony',
-    text: 'A bright Mediterranean-style apartment with its own balcony and an included private parking space.',
+    text: 'An apartment with a private balcony, equipped kitchen and parking space No. 39 inside the residence.',
     features: ['Bedroom', 'Sofa bed', 'Equipped kitchen', 'Private bathroom', 'Private parking included', 'Air conditioning', 'Balcony'],
     href: '/en/appartamento-superior-con-balcone',
   },
   {
     name: 'Superior Apartment',
-    text: 'A welcoming, recently refurbished apartment in the heart of San Nicola Arcella.',
-    features: ['Bedroom', 'Sofa bed', 'Equipped kitchen', 'Private bathroom', 'Paid public parking nearby', 'Air conditioning'],
+    text: 'A renovated apartment with an equipped kitchen, a short walk from the old town.',
+    features: ['Bedroom', 'Sofa bed', 'Equipped kitchen', 'Private bathroom', 'Public blue-line parking nearby', 'Air conditioning'],
     href: '/en/appartamento-superior',
   },
 ];
@@ -138,7 +139,7 @@ export default function EnglishHome() {
           <div className="heroContent">
             <p className="eyebrow">San Nicola Arcella · Riviera dei Cedri</p>
             <h1>Al Belvedere di San Nicola Arcella</h1>
-            <p className="subtitle">Bright, welcoming Mediterranean holiday apartments for enjoying Calabria&apos;s beautiful coast, peaceful atmosphere and unforgettable views.</p>
+            <p className="subtitle">Two holiday apartments with equipped kitchens in central San Nicola Arcella, near the Belvedere and village restaurants.</p>
             <div className="heroActions">
               <a href="#apartments" className="btn primary">Explore the apartments</a>
               <a href="#contact" className="btn secondary">Enquire about availability</a>
@@ -149,8 +150,8 @@ export default function EnglishHome() {
 
         <section className="intro">
           <p className="sectionLabel">Boutique apartments</p>
-          <h2>Your holiday home by the sea, made for slowing down.</h2>
-          <p>At Al Belvedere, natural light and Mediterranean details meet a central location just a short walk from San Nicola Arcella&apos;s charming old town.</p>
+          <h2>Two apartments in the heart of the village.</h2>
+          <p>Stay close to San Nicola Arcella&apos;s old town and panoramic Belvedere. Walk to local cafés and restaurants, and explore the beaches of the Riviera dei Cedri.</p>
         </section>
 
         <section id="apartments" className="apartments">
@@ -175,8 +176,8 @@ export default function EnglishHome() {
         </section>
 
         <section className="experience">
-          <div><p className="sectionLabel">The experience</p><h2>Beaches, coastal villages, sunsets and slower days.</h2></div>
-          <p>From Arcomagno and Dino Island to the beaches of the Riviera dei Cedri and the old town&apos;s narrow lanes, every day brings a new experience.</p>
+          <div><p className="sectionLabel">The experience</p><h2>From the village to Arcomagno.</h2></div>
+          <p>Explore Arcomagno, the nearby beaches, Praia a Mare and Dino Island, starting from the streets of San Nicola Arcella.</p>
         </section>
 
         <section id="place" className="place">
@@ -190,13 +191,13 @@ export default function EnglishHome() {
           <div className="placeText">
             <p className="sectionLabel">Discover</p>
             <h2>San Nicola Arcella</h2>
-            <p>One of Calabria&apos;s most picturesque coastal villages, with dramatic cliffs, sweeping Tyrrhenian Sea views and easy access to Arcomagno, Praia a Mare and Scalea.</p>
+            <p>Visit the old town, the Belvedere overlooking the Gulf of Policastro and the famous Arcomagno rock arch.</p>
             <Link href="/en/san-nicola-arcella" className="placeButton">Discover the local area</Link>
           </div>
         </section>
 
         <section className="amenities">
-          <p className="sectionLabel">Comfort</p><h2>Everyday essentials, thoughtfully provided.</h2>
+          <p className="sectionLabel">Comfort</p><h2>Everything you need for your stay.</h2>
           <div className="amenityGrid">
             <span><MapPin size={20}/> Central location</span>
             <span><Car size={20}/> Parking varies by apartment</span>
@@ -209,20 +210,7 @@ export default function EnglishHome() {
             <span><Sheet size={20}/> Bed linen included</span>
             <span><Smartphone size={20}/> Remote check-in</span>
           </div>
-          <div className="amenityStrip">
-            <img loading="lazy" decoding="async" src="/images/kitchen1.jpg" alt="Mediterranean kitchen"/>
-            <img loading="lazy" decoding="async" src="/images/bathroom1.jpg" alt="Private bathroom"/>
-            <img loading="lazy" decoding="async" src="/images/detail1.jpg" alt="Apartment details"/>
-            <img loading="lazy" decoding="async" src="/images/balcony1.jpg" alt="Private balcony"/>
-            <img loading="lazy" decoding="async" src="/images/bedroom1.jpg" alt="Comfortable bedroom"/>
-            <img loading="lazy" decoding="async" src="/images/sofa1.jpg" alt="Living room"/>
-            <img loading="lazy" decoding="async" src="/images/kitchen2.jpg" alt="Equipped kitchen"/>
-            <img loading="lazy" decoding="async" src="/images/bathroom2.jpg" alt="Bathroom"/>
-            <img loading="lazy" decoding="async" src="/images/detail2.jpg" alt="Apartment interior details"/>
-            <img loading="lazy" decoding="async" src="/images/external_view.jpg" alt="Exterior of the residence"/>
-            <img loading="lazy" decoding="async" src="/images/bedroom2.jpg" alt="Light-filled bedroom"/>
-            <img loading="lazy" decoding="async" src="/images/sofa2.jpg" alt="Sofa and relaxation area"/>
-          </div>
+          <AmenitiesGallery language="en" />
           <div className="galleryCta"><a href="#apartments" className="placeButton">View apartments</a></div>
           <p className="galleryDirectNote">Contact us directly for assistance and a tailored quote.</p>
         </section>
@@ -237,7 +225,7 @@ export default function EnglishHome() {
           <details>
             <summary>Is parking available?</summary>
             <p>The Superior Apartment with Balcony includes private parking space No. 39 inside the residence.
-              The Superior Apartment without balcony does not include private parking. Paid public parking spaces marked with blue lines are available nearby, subject to availability.
+              The Superior Apartment without balcony does not include private parking. Public blue-line parking spaces are available nearby, subject to availability.
               <br/><br/>Both apartments can be accessed through the restricted-traffic zone (ZTL). Send us your vehicle registration number before arrival and we will register it for access.</p>
           </details>
           <details>
@@ -275,6 +263,8 @@ export default function EnglishHome() {
               <img src="/images/whatsapp.png" alt="WhatsApp" className="btnSvgIcon"/>WhatsApp
             </a>
             <a className="btn phoneBtn" href="mailto:giovanniesposito99.ge@gmail.com">Email</a>
+            <a className="btn phoneBtn" href="https://www.booking.com/hotel/it/al-belvedere-di-san-nicola-arcella.it.html"
+              target="_blank" rel="noopener noreferrer">Booking.com</a>
           </div>
         </section>
 

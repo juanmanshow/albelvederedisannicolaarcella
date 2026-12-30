@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import AmenitiesGallery from '@/components/AmenitiesGallery';
 import {
   MapPin,
   Car,
@@ -20,13 +21,13 @@ import {
 const apartments = [
   {
     name: 'Appartamento Superior con balcone',
-    text: 'Luminoso, mediterraneo, ideale per vivere San Nicola Arcella tra mare, relax e comfort.',
+    text: 'Balcone privato, cucina attrezzata e posto auto n. 39 all’interno del residence.',
     features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato','Aria Condizionata','Wi-Fi Gratuito','Posto auto privato','Balcone'],
   },
   {
     name: 'Appartamento Superior',
-    text: 'Adiacente e appena rinnovato, perfetto per famiglie, coppie o soggiorni con amici.',
-    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato','Aria Condizionata','Wi-Fi Gratuito','Strisce blu incluse nel prezzo'],
+    text: 'Appartamento rinnovato con cucina attrezzata, a pochi passi dal centro storico.',
+    features: ['Camera da letto', 'Divano letto', 'Cucina attrezzata', 'Bagno privato','Aria Condizionata','Wi-Fi Gratuito','Parcheggio pubblico su strisce blu'],
   },
 ];
 const placeImages = [
@@ -245,25 +246,25 @@ export default function Home() {
           <p className="eyebrow">San Nicola Arcella · Riviera dei Cedri</p>
           <h1>Al Belvedere di San Nicola Arcella</h1>
           <p className="subtitle">
-            Appartamenti mediterranei, luminosi e accoglienti, per vivere la Calabria tra mare,
-             quiete e panorami mozzafiato.
+            Due appartamenti con cucina attrezzata nel centro di San Nicola Arcella,
+            vicino al Belvedere e ai locali del borgo.
           </p>
           <div className="heroActions">
             <a href="#apartments" className="btn primary">Scopri gli appartamenti</a>
             <a href="#contact" className="btn secondary">Richiedi disponibilità</a>
           </div>
           <p className="directBookingNote">
-            Prenota direttamente per ricevere assistenza e condizioni economiche dedicate.
+            Contattaci direttamente per disponibilità e preventivi.
           </p>
         </div>
       </section>
 
       <section className="intro">
         <p className="sectionLabel">Boutique apartments</p>
-        <h2>Una casa al mare pensata per rallentare.</h2>
+        <h2>Due appartamenti nel cuore del borgo.</h2>
         <p>
-          Al Belvedere nasce per chi cerca un soggiorno semplice ma curato: luce naturale, dettagli
-          mediterranei, posizione centrale per immergersi nel fascino autentico di San Nicola Arcella.
+          Soggiorna a pochi passi dal centro storico e dal Belvedere panoramico.
+          Puoi raggiungere a piedi bar e ristoranti e partire alla scoperta delle spiagge della Riviera dei Cedri.
         </p>
       </section>
 
@@ -324,11 +325,11 @@ export default function Home() {
       <section className="experience">
         <div>
           <p className="sectionLabel">The experience</p>
-          <h2>Mare, borghi, tramonti e giornate lente.</h2>
+          <h2>Dal borgo all’Arcomagno.</h2>
         </div>
         <p>
-          Dall’Arcomagno all’Isola di Dino, dalle spiagge della Riviera dei Cedri ai vicoli del borgo:
-          ogni giornata può essere diversa, senza perdere quella sensazione di casa.
+          Dai vicoli del centro storico puoi esplorare l’Arcomagno, le spiagge della costa,
+          Praia a Mare e l’Isola di Dino.
         </p>
       </section>
 
@@ -350,19 +351,18 @@ export default function Home() {
           <p className="sectionLabel">Discover</p>
           <h2>San Nicola Arcella</h2>
           <p>
-            Uno dei luoghi più suggestivi della costa calabrese, sospeso tra mare, roccia e panorami
-            aperti sul Tirreno. Una base ideale per scoprire Arcomagno, Praia a Mare, Scalea e la
-            Riviera dei Cedri.
+            Il centro storico, il Belvedere affacciato sul Golfo di Policastro e l’Arcomagno
+            sono alcuni dei luoghi da scoprire durante il soggiorno.
           </p>
-          <a href="#contact" className="placeButton">
-            Organizza il tuo soggiorno
+          <a href="/san-nicola-arcella" className="placeButton">
+            Scopri San Nicola Arcella
           </a>
         </div>
       </section>
 
       <section className="amenities">
         <p className="sectionLabel">Comfort</p>
-        <h2>Servizi essenziali, atmosfera curata.</h2>
+        <h2>Tutto quello che serve per il soggiorno.</h2>
         <div className="amenityGrid">
           <span>
             <MapPin size={20} />
@@ -406,28 +406,14 @@ export default function Home() {
           </span>
         </div>
 
-        <div className="amenityStrip">
-          <img loading="lazy" decoding="async" src="/images/kitchen1.jpg"     alt="Mediterranean kitchen apartment in San Nicola Arcella"/>
-          <img loading="lazy" decoding="async" src="/images/bathroom1.jpg" alt="Private bathroom apartment Calabria" />
-          <img loading="lazy" decoding="async" src="/images/detail1.jpg" alt="Interior design detail Al Belvedere apartment" />
-          <img loading="lazy" decoding="async" src="/images/balcony1.jpg" alt="Balcony apartment in San Nicola Arcella" />
-          <img loading="lazy" decoding="async" src="/images/bedroom1.jpg" alt="Bedroom apartment near Arcomagno" />
-          <img loading="lazy" decoding="async" src="/images/sofa1.jpg" alt="Living room apartment Calabria" />
-          <img loading="lazy" decoding="async" src="/images/kitchen2.jpg" alt="Equipped kitchen holiday apartment Calabria" />
-          <img loading="lazy" decoding="async" src="/images/bathroom2.jpg" alt="Modern bathroom Al Belvedere" />
-          <img loading="lazy" decoding="async" src="/images/detail2.jpg" alt="Mediterranean apartment details" />
-          <img loading="lazy" decoding="async" src="/images/external_view.jpg" alt="Exterior view San Nicola Arcella apartment" />
-          <img loading="lazy" decoding="async" src="/images/bedroom2.jpg" alt="Bright bedroom Riviera dei Cedri apartment" />
-          <img loading="lazy" decoding="async" src="/images/sofa2.jpg" alt="Relax area apartment Calabria"
- />
-        </div>
+        <AmenitiesGallery language="it" />
         <div className="galleryCta">
           <a href="#apartments" className="placeButton">
             Scopri gli appartamenti
           </a>
         </div>
         <p className="galleryDirectNote">
-          Prenota direttamente per ricevere assistenza e condizioni economiche dedicate.
+          Contattaci direttamente per disponibilità e preventivi.
         </p>
       </section>
       <section id="contact" className="contact">
@@ -463,6 +449,8 @@ export default function Home() {
           >
             E-mail
           </a>
+          <a className="btn phoneBtn" href="https://www.booking.com/hotel/it/al-belvedere-di-san-nicola-arcella.it.html"
+            target="_blank" rel="noopener noreferrer">Booking.com</a>
         </div>
       </section>
       <section id="faq" className="faq">
@@ -478,7 +466,7 @@ export default function Home() {
           <summary>È disponibile il posto auto?</summary>
           <p>Il Superior con balcone dispone del posto auto privato n. 39 all’interno del residence, incluso nel soggiorno.
             Il Superior senza balcone non dispone di posto auto privato: nelle vicinanze sono presenti parcheggi pubblici
-            a strisce blu a pagamento, soggetti a disponibilità.
+            su strisce blu, soggetti a disponibilità.
             <br /><br />Per entrambi gli appartamenti è possibile accedere alla ZTL.
             Comunicaci la targa del veicolo prima dell’arrivo: penseremo noi a registrarla per l’accesso.
           </p>
