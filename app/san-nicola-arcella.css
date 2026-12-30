@@ -1,0 +1,303 @@
+
+
+/* San Nicola Arcella guide — full editorial layout (IT and EN).
+   Scoped to .place* classes so apartment and homepage styles remain unchanged. */
+
+.placePageHero {
+  position: relative;
+  min-height: min(810px, 91svh);
+  display: flex;
+  align-items: flex-end;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(155px, 19vw, 235px) max(7vw, 24px) clamp(75px, 10vw, 130px);
+  background: #173746;
+  color: #fff;
+}
+.placePageHeroImage {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-size: cover;
+  background-position: center 48%;
+  transform: scale(1.015);
+}
+.placePageHero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(13, 35, 45, 0.53) 0%, rgba(13,35,45,.16) 80%),
+    linear-gradient(0deg, rgba(13,35,45,.72) 0%, transparent 58%);
+}
+.placePageHeroContent {
+  width: min(860px, 100%);
+}
+.placePageHero .sectionLabel {
+  color: #e8dcc8;
+  font-weight: 600;
+}
+.placePageHero h1 {
+  font-size: clamp(60px, 10vw, 128px);
+  line-height: .96;
+  text-wrap: balance;
+  margin-bottom: 27px;
+  color: #fff;
+}
+.placePageHeroContent > p:not(.sectionLabel) {
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.7;
+  max-width: 660px;
+  color: rgba(255,255,255,.94);
+  margin: 0 0 34px;
+}
+.placePageHero .heroActions { gap: 14px; }
+.placePageHero .btn.secondary {
+  color: #fff;
+  border-color: rgba(255,255,255,.9);
+}
+
+.placeIntro {
+  padding: clamp(85px, 10vw, 150px) 7vw clamp(90px, 10vw, 130px);
+  text-align: center;
+  background: #f8f5f1;
+}
+.placeIntro .sectionLabel { color: #417d98; }
+.placeIntro h2 {
+  max-width: 940px;
+  margin: 0 auto 34px;
+  font-size: clamp(40px, 5.3vw, 76px);
+  text-wrap: balance;
+  color: #173746;
+}
+.placeIntro > p:not(.sectionLabel) {
+  max-width: 760px;
+  margin: 0 auto 17px;
+  font-size: clamp(16px, 1.55vw, 19px);
+  line-height: 1.85;
+  color: #45575f;
+}
+
+.placeHighlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 30px);
+  padding: 0 7vw clamp(85px, 10vw, 145px);
+  background: #f8f5f1;
+}
+.placeHighlights .highlightCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #fff;
+  padding: clamp(27px, 3.2vw, 49px);
+  min-height: 315px;
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(23,55,70,.055);
+}
+.placeHighlights .highlightCard svg {
+  color: #417d98;
+  margin-bottom: 32px;
+  flex-shrink: 0;
+}
+.placeHighlights .highlightCard h3 {
+  color: #173746;
+  font-size: clamp(27px, 2.7vw, 38px);
+  margin-bottom: 20px;
+}
+.placeHighlights .highlightCard p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.85;
+  color: #516168;
+}
+
+.placeEditorialSection {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 550px;
+  background: #fff;
+}
+.placeEditorialSection.reverse {
+  background: #edf2f2;
+}
+.placeEditorialSection .placeTextBlock {
+  align-self: center;
+  max-width: 700px;
+  padding: clamp(65px, 8vw, 130px) clamp(32px, 7vw, 125px);
+}
+.placeEditorialSection .placeTextBlock .sectionLabel { color: #417d98; }
+.placeEditorialSection .placeTextBlock h2 {
+  font-size: clamp(38px, 4vw, 61px);
+  color: #173746;
+  line-height: 1.12;
+  text-wrap: balance;
+  margin-bottom: 29px;
+}
+.placeEditorialSection .placeTextBlock p:not(.sectionLabel) {
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #485960;
+}
+.placeEditorialSection .placeSideImage {
+  min-height: 550px;
+  background-position: center;
+  background-size: cover;
+}
+
+.placeInfo {
+  padding: clamp(90px, 10vw, 145px) 7vw;
+  text-align: center;
+  background: #173746;
+  color: #fff;
+}
+.placeInfo .sectionLabel { color: #b7d5e0; }
+.placeInfo h2 {
+  margin: 0 auto 58px;
+  font-size: clamp(40px, 5vw, 68px);
+  text-wrap: balance;
+  max-width: 850px;
+}
+.placeInfo .infoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(22px, 3vw, 55px);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.placeInfo .infoGrid > div {
+  padding: 15px 20px 0;
+  text-align: center;
+}
+.placeInfo .infoGrid svg {
+  color: #a7cfdf;
+  margin-bottom: 23px;
+}
+.placeInfo .infoGrid h3 {
+  font-size: clamp(25px, 2.5vw, 34px);
+  margin-bottom: 17px;
+}
+.placeInfo .infoGrid p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255,255,255,.8);
+  margin: 0;
+}
+
+.placeFaq {
+  background: #f8f5f1;
+  padding: clamp(85px, 9vw, 140px) max(7vw, 22px);
+}
+.placeFaq > .sectionLabel,
+.placeFaq > h2 {
+  display: block;
+  max-width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.placeFaq > .sectionLabel { color: #417d98; }
+.placeFaq > h2 {
+  color: #173746;
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 1.1;
+  text-wrap: balance;
+  margin-bottom: 54px;
+}
+.placeFaq details {
+  max-width: 900px;
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(23,55,70,.17);
+  padding: 24px 0;
+}
+.placeFaq details:first-of-type { border-top: 1px solid rgba(23,55,70,.17); }
+.placeFaq summary {
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+  padding: 7px 40px 7px 0;
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 2.2vw, 28px);
+  line-height: 1.4;
+  color: #173746;
+}
+.placeFaq summary::-webkit-details-marker { display: none; }
+.placeFaq summary::after {
+  content: '+';
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 300;
+}
+.placeFaq details[open] summary::after { content: '−'; }
+.placeFaq details p {
+  max-width: 760px;
+  margin: 18px 0 7px;
+  color: #485960;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.placeCta {
+  padding: clamp(95px, 11vw, 160px) 7vw;
+  background: #e8dcc8;
+  color: #173746;
+  text-align: center;
+}
+.placeCta h2 {
+  max-width: 920px;
+  margin: 0 auto 28px;
+  font-size: clamp(45px, 6vw, 82px);
+  text-wrap: balance;
+}
+.placeCta > p:not(.sectionLabel) {
+  max-width: 690px;
+  margin: 0 auto 36px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.placeCta .heroActions { justify-content: center; }
+.placeCta .btn.primary { background: #173746; color: #fff; }
+.placeCta .btn.primary:hover { background: #417d98; }
+.placeCta .btn.secondary { border: 1px solid #173746; color: #173746; }
+
+@media (max-width: 900px) {
+  .placeHighlights { grid-template-columns: 1fr; }
+  .placeHighlights .highlightCard { min-height: 0; }
+  .placeEditorialSection { grid-template-columns: 1fr; }
+  .placeEditorialSection .placeSideImage { min-height: 400px; }
+  .placeEditorialSection.reverse .placeSideImage { order: 2; }
+  .placeEditorialSection .placeTextBlock { max-width: none; padding: 75px 7vw; }
+  .placeInfo .infoGrid { grid-template-columns: 1fr; gap: 45px; }
+}
+@media (max-width: 600px) {
+  .placePageHero {
+    min-height: 740px;
+    min-height: 87svh;
+    padding: 160px 24px 72px;
+  }
+  .placePageHeroImage { background-position: 54% center; }
+  .placePageHero h1 { font-size: clamp(51px, 12vw, 74px); }
+  .placePageHeroContent > p:not(.sectionLabel) { font-size: 16px; }
+  .placePageHero .heroActions { align-items: stretch; flex-direction: column; }
+  .placePageHero .heroActions > a { text-align: center; }
+  .placeIntro { padding: 78px 24px 72px; }
+  .placeIntro h2 { font-size: 39px; }
+  .placeHighlights { padding: 0 24px 82px; gap: 15px; }
+  .placeHighlights .highlightCard { padding: 33px; border-radius: 10px; }
+  .placeEditorialSection .placeTextBlock { padding: 72px 24px; }
+  .placeEditorialSection .placeTextBlock h2 { font-size: 39px; }
+  .placeEditorialSection .placeSideImage { min-height: 300px; }
+  .placeInfo { padding: 85px 24px; }
+  .placeInfo h2 { margin-bottom: 42px; }
+  .placeInfo .infoGrid > div { padding: 7px 5px 0; }
+  .placeFaq { padding: 80px 24px; }
+  .placeFaq > h2 { margin-bottom: 37px; }
+  .placeCta { padding: 92px 24px; }
+  .placeCta .heroActions { flex-direction: column; align-items: stretch; }
+  .placeCta .heroActions > a { text-align: center; }
+}
