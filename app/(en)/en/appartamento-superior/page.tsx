@@ -99,7 +99,7 @@ export default function EnglishApartmentPage() {
       <section className="apartmentPageHero">
         <p className="sectionLabel">Holiday apartment</p>
         <h1>Superior Apartment</h1>
-        <p>A welcoming, recently refurbished apartment in central San Nicola Arcella, with a bedroom, a sofa bed and a fully equipped kitchen.</p>
+        <p>A renovated apartment with a bedroom, sofa bed and equipped kitchen, a short walk from the old town.</p>
         <div className="heroActions">
           <a href={'https://wa.me/393485721282?text=' + encodeURIComponent('Hello! I would like to enquire about availability for the Superior Apartment.')}
             className="btn primary whatsappBtn" target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -125,18 +125,18 @@ export default function EnglishApartmentPage() {
       <section className="apartmentPageContent">
         <div>
           <p className="sectionLabel">Apartment details</p>
-          <h2>Comfort, convenience and a Mediterranean feel.</h2>
+          <h2>Apartment spaces and amenities.</h2>
         </div>
         <div className="apartmentPageText">
           <p>Ideal for couples and families, the apartment has a separate bedroom, a sofa bed,
             a fully equipped kitchen, a private bathroom and air conditioning.</p>
-          <p>Public blue-line parking spaces (paid) are available nearby, subject to availability. No private parking space is included.</p>
+          <p>Public blue-line parking spaces are available nearby, subject to availability. No private parking space is included.</p>
           <p>Access to both apartments is through the restricted-traffic zone (ZTL).
             Please send us your vehicle registration number before arrival;
             we will take care of registering it for access.</p>
           <ul>
             <li><MapPin size={20} /> Central location</li>
-            <li><Car size={20} /> Paid public parking (blue lines)</li>
+            <li><Car size={20} /> Public blue-line parking</li>
             <li><Snowflake size={20} /> Air conditioning</li>
             <li><CookingPot size={20} /> Equipped kitchen</li>
             <li><Bath size={20} /> Private bathroom</li>

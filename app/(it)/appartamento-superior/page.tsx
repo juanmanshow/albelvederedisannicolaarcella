@@ -180,8 +180,8 @@ export default function AppartamentoSuperior() {
         <h1>Appartamento Superior</h1>
 
         <p>
-          Un appartamento accogliente e appena rinnovato, pensato per vivere San Nicola
-          Arcella con semplicità, comfort e una posizione centrale.
+          Appartamento rinnovato con camera da letto, divano letto e cucina attrezzata,
+          a pochi passi dal centro storico.
         </p>
 
         <div className="heroActions">
@@ -245,14 +245,14 @@ export default function AppartamentoSuperior() {
       <section className="apartmentPageContent">
         <div>
           <p className="sectionLabel">Details</p>
-          <h2>Comfort essenziale, atmosfera curata.</h2>
+          <h2>Spazi e servizi dell’appartamento.</h2>
         </div>
 
         <div className="apartmentPageText">
           <p>
             Ideale per coppie, famiglie o piccoli gruppi, l’appartamento offre camera da
             letto, divano letto, cucina attrezzata, bagno privato e aria condizionata.
-            Non è incluso un posto auto privato: nelle vicinanze si trovano strisce blu a pagamento, soggette a disponibilità.
+            Non è incluso un posto auto privato: nelle vicinanze si trovano parcheggi pubblici su strisce blu, soggetti a disponibilità.
           </p>
 
           <p>Entrambi gli appartamenti sono raggiungibili attraverso la ZTL.
@@ -265,7 +265,7 @@ export default function AppartamentoSuperior() {
             </li>
             <li>
               <Car size={20} />
-              Strisce blu a pagamento
+              Parcheggio pubblico su strisce blu
             </li>
             <li>
               <Snowflake size={20} />

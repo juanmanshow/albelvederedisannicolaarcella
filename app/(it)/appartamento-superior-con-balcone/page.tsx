@@ -180,8 +180,8 @@ export default function AppartamentoSuperiorConBalcone() {
         <h1>Appartamento Superior con balcone</h1>
 
         <p>
-          Un appartamento luminoso e mediterraneo, con balcone privato, pensato
-          per vivere San Nicola Arcella tra comfort, quiete e posizione centrale.
+          Appartamento con balcone privato e posto auto n. 39 incluso nel residence,
+          a pochi passi dal centro storico.
         </p>
 
         <div className="heroActions">
@@ -245,7 +245,7 @@ export default function AppartamentoSuperiorConBalcone() {
       <section className="apartmentPageContent">
         <div>
           <p className="sectionLabel">Details</p>
-          <h2>Comfort essenziale, atmosfera curata.</h2>
+          <h2>Spazi e servizi dell’appartamento.</h2>
         </div>
 
         <div className="apartmentPageText">
