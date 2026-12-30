@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
+import AmenitiesGallery from '@/components/AmenitiesGallery';
 import {
   MapPin,
   Car,
@@ -405,14 +406,7 @@ export default function Home() {
           </span>
         </div>
 
-        <div className="amenityStrip">
-          <img loading="lazy" decoding="async" src="/images/kitchen1.jpg" alt="Cucina attrezzata"/>
-          <img loading="lazy" decoding="async" src="/images/bedroom1.jpg" alt="Camera da letto"/>
-          <img loading="lazy" decoding="async" src="/images/bathroom1.jpg" alt="Bagno privato"/>
-          <img loading="lazy" decoding="async" src="/images/balcony1.jpg" alt="Balcone dell'appartamento"/>
-          <img loading="lazy" decoding="async" src="/images/external_view.jpg" alt="Esterno del residence"/>
-          <img loading="lazy" decoding="async" src="/images/detail1.jpg" alt="Dettagli degli interni"/>
-        </div>
+        <AmenitiesGallery language="it" />
         <div className="galleryCta">
           <a href="#apartments" className="placeButton">
             Scopri gli appartamenti
@@ -455,6 +449,8 @@ export default function Home() {
           >
             E-mail
           </a>
+          <a className="btn phoneBtn" href="https://www.booking.com/hotel/it/al-belvedere-di-san-nicola-arcella.it.html"
+            target="_blank" rel="noopener noreferrer">Booking.com</a>
         </div>
       </section>
       <section id="faq" className="faq">

@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import EnglishFooter from '@/components/EnglishFooter';
+import AmenitiesGallery from '@/components/AmenitiesGallery';
 
 const apartments = [
   {
@@ -209,14 +210,7 @@ export default function EnglishHome() {
             <span><Sheet size={20}/> Bed linen included</span>
             <span><Smartphone size={20}/> Remote check-in</span>
           </div>
-          <div className="amenityStrip">
-          <img loading="lazy" decoding="async" src="/images/kitchen1.jpg" alt="Equipped kitchen"/>
-          <img loading="lazy" decoding="async" src="/images/bedroom1.jpg" alt="Bedroom"/>
-          <img loading="lazy" decoding="async" src="/images/bathroom1.jpg" alt="Private bathroom"/>
-          <img loading="lazy" decoding="async" src="/images/balcony1.jpg" alt="Apartment balcony"/>
-          <img loading="lazy" decoding="async" src="/images/external_view.jpg" alt="Residence exterior"/>
-          <img loading="lazy" decoding="async" src="/images/detail1.jpg" alt="Interior detail"/>
-        </div>
+          <AmenitiesGallery language="en" />
           <div className="galleryCta"><a href="#apartments" className="placeButton">View apartments</a></div>
           <p className="galleryDirectNote">Contact us directly for assistance and a tailored quote.</p>
         </section>
@@ -269,6 +263,8 @@ export default function EnglishHome() {
               <img src="/images/whatsapp.png" alt="WhatsApp" className="btnSvgIcon"/>WhatsApp
             </a>
             <a className="btn phoneBtn" href="mailto:giovanniesposito99.ge@gmail.com">Email</a>
+            <a className="btn phoneBtn" href="https://www.booking.com/hotel/it/al-belvedere-di-san-nicola-arcella.it.html"
+              target="_blank" rel="noopener noreferrer">Booking.com</a>
           </div>
         </section>
 
