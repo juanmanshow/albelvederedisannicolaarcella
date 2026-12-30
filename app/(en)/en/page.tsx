@@ -109,7 +109,7 @@ export default function EnglishHome() {
                 <Link href="/en/appartamento-superior">Superior</Link>
               </div>
             </div>
-            <Link href="/en#place">San Nicola Arcella</Link>
+            <Link href="/en/san-nicola-arcella">San Nicola Arcella</Link>
             <Link href="/en#reviews">Reviews</Link>
             <Link href="/en#contact">Contact</Link>
             <Link href="/en#faq">FAQ</Link>
@@ -126,7 +126,7 @@ export default function EnglishHome() {
               <Link href="/en/appartamento-superior" onClick={()=>setMenuOpen(false)}>Superior</Link>
             </div>
           </div>
-          <a href="#place" onClick={()=>setMenuOpen(false)}>San Nicola Arcella</a>
+          <Link href="/en/san-nicola-arcella" onClick={()=>setMenuOpen(false)}>San Nicola Arcella</Link>
           <a href="#reviews" onClick={()=>setMenuOpen(false)}>Reviews</a>
           <a href="#contact" onClick={()=>setMenuOpen(false)}>Contact</a>
           <a href="#faq" onClick={()=>setMenuOpen(false)}>FAQ</a>
